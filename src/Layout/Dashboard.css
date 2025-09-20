@@ -1,0 +1,6 @@
+.dashboad-nav a.active{
+  background-color: palegoldenrod;
+  color:white;
+  padding:10px;
+  border-radius: 10px;
+}
